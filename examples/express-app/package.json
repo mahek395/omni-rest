@@ -4,8 +4,8 @@
   "description": "Express.js example using omni-rest for auto-generated REST APIs",
   "main": "index.ts",
   "scripts": {
-    "dev": "tsx watch index.ts",
-    "start": "tsx index.ts",
+    "dev": "node init && tsx watch index.ts",
+    "start": "node init && tsx index.ts",
     "db:generate": "prisma generate",
     "db:push": "prisma db push",
     "db:seed": "tsx prisma/seed.ts"

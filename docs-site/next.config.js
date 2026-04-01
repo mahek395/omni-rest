@@ -14,4 +14,4 @@ const nextConfig = {
   // assetPrefix: process.env.NODE_ENV === 'production' ? '/omni-rest/' : '',
 }
 
-module.exports = withNextra(nextConfig)
+module.exports = withNextra(nextConfig);

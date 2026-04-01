@@ -1,7 +1,7 @@
 {
   "name": "omni-rest-client",
   "version": "0.1.0",
-  "description": "Frontend code generator for omni-rest — no Prisma required",
+  "description": "Frontend code generator for omni-rest \u2014 no Prisma required",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
@@ -13,8 +13,8 @@
     "README.md"
   ],
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch",
+    "build": "node init && tsup",
+    "dev": "node init && tsup --watch",
     "test": "vitest run",
     "clean": "rimraf dist",
     "prepublishOnly": "npm run clean && npm run build && npm test"
@@ -31,8 +31,12 @@
     "react-dom": ">=18.0.0"
   },
   "peerDependenciesMeta": {
-    "react": { "optional": false },
-    "react-dom": { "optional": false }
+    "react": {
+      "optional": false
+    },
+    "react-dom": {
+      "optional": false
+    }
   },
   "generatedDependencies": {
     "note": "These packages are required by the generated components. Install them in your frontend project.",
